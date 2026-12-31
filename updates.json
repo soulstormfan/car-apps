@@ -2,12 +2,13 @@
  "apps": [
   {
    "pkg": "app.nightdeck.launcher",
-   "code": 118,
-   "name": "2.63",
-   "file": "Nightdeck 2.63.apk",
-   "sha256": "a4d3605113e5a07c647403d28ea1a6e1b9191f0062ec522c43b98a51f7de2697",
+   "code": 119,
+   "name": "2.64",
+   "file": "Nightdeck 2.64.apk",
+   "sha256": "a36b55d5174691252e1fa5d46b119c8ba1f17911b6bdfc71878c2bcf3003c55a",
    "notes": [
-    "Nebula, Horizon, Flare and Aurora: the two colours of the cover slowly travel round it and change places, in the lines and in the clouds. The speed is in Settings, Visualizer, Clouds, sparkles, moving colours."
+    "A cover with only one colour gets a little of a matching second one, in the visualizer and on the LED strips: red and blue get purple, yellow orange, green another green.",
+    "Covers with two real colours stay as they are."
    ]
   },
   {
