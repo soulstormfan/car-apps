@@ -2,22 +2,23 @@
  "apps": [
   {
    "pkg": "app.nightdeck.launcher",
-   "code": 103,
-   "name": "2.48",
-   "file": "Nightdeck 2.48.apk",
-   "sha256": "6ff67b1e7efe5ed06517fa4f60c64a1cd9189f57b133202d7e5495ca4442feee",
+   "code": 104,
+   "name": "2.49",
+   "file": "Nightdeck 2.49.apk",
+   "sha256": "0f4feccb85c280fdf4ac57816351e0951ec1fe1b614031f7d8f1505db42414ce",
    "notes": [
-    "Update notice at the bottom of the player instead of over the map"
+    "Strips get darker with the evening, on top of the headlights",
+    "Settings, Cabin lights, LED strips darker by night"
    ]
   },
   {
    "pkg": "app.cabinglow.lights",
-   "code": 22,
-   "name": "3.0",
-   "file": "CabinGlow 3.0.apk",
-   "sha256": "d9f44cf8e0ac6b04e60278dad1d668f5d2991a6e10956e3f12016025568f1f75",
+   "code": 23,
+   "name": "3.1",
+   "file": "CabinGlow 3.1.apk",
+   "sha256": "4da26e478e1c26724edd2cdbfd253f8793b9d32cc3eba1c124e722587e990837",
    "notes": [
-    "Normal brightness at the start"
+    "Needed for the darker strips in the evening"
    ]
   }
  ]
