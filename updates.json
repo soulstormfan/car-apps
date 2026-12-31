@@ -2,13 +2,12 @@
  "apps": [
   {
    "pkg": "app.nightdeck.launcher",
-   "code": 119,
-   "name": "2.64",
-   "file": "Nightdeck 2.64.apk",
-   "sha256": "a36b55d5174691252e1fa5d46b119c8ba1f17911b6bdfc71878c2bcf3003c55a",
+   "code": 120,
+   "name": "2.65",
+   "file": "Nightdeck 2.65.apk",
+   "sha256": "b3e77d85a6af32015b2fbd2de4821096bda6ccf949823715f089acc53ae1b00d",
    "notes": [
-    "A cover with only one colour gets a little of a matching second one, in the visualizer and on the LED strips: red and blue get purple, yellow orange, green another green.",
-    "Covers with two real colours stay as they are."
+    "Flare: the song progress on the ring can be switched off. Settings, Visualizer, Song progress on the ring."
    ]
   },
   {
