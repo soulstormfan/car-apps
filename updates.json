@@ -2,12 +2,14 @@
  "apps": [
   {
    "pkg": "app.nightdeck.launcher",
-   "code": 108,
-   "name": "2.53",
-   "file": "Nightdeck 2.53.apk",
-   "sha256": "05b20ec6984d609f651d7f3e782bcb2a79c0a96c5ef445b533151f74089d1ec3",
+   "code": 109,
+   "name": "2.54",
+   "file": "Nightdeck 2.54.apk",
+   "sha256": "5ede10724d8249daade1fd940223f428d467b10e9470aaf884aa2872780029c1",
    "notes": [
-    "Shows the version of CabinGlow the same way as its own"
+    "Speed bar in the main colour of the cover",
+    "Flames at the end of the bar when accelerating hard",
+    "Both in Settings, Speedometer"
    ]
   },
   {
