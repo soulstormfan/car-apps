@@ -2,13 +2,13 @@
  "apps": [
   {
    "pkg": "app.nightdeck.launcher",
-   "code": 115,
-   "name": "2.60",
-   "file": "Nightdeck 2.60.apk",
-   "sha256": "209fcba03d4247935fe1bc10e72a37f68882a15865b6cda11c422c61c925d2be",
+   "code": 116,
+   "name": "2.61",
+   "file": "Nightdeck 2.61.apk",
+   "sha256": "b42b9d5931bd2dc4832042a79b4abce4feeb20cb052427d47368e00451560fe8",
    "notes": [
-    "New behind the cover: a ring of light with clouds and sparkles that follow the music, in the colours of the cover. The cover and everything else stay where they are.",
-    "Four styles: Nebula, Horizon, Flare (its ring shows how far the song is) and Aurora. Settings, Visualizer, Ring and space behind the cover."
+    "Nebula, Horizon, Flare and Aurora are now in the visualizer list with the other effects, so only one runs around the cover and nothing overlaps. Settings, Visualizer, last row.",
+    "Their clouds and sparkles can be set there too."
    ]
   },
   {
