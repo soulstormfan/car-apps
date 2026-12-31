@@ -2,22 +2,23 @@
  "apps": [
   {
    "pkg": "app.nightdeck.launcher",
-   "code": 105,
-   "name": "2.50",
-   "file": "Nightdeck 2.50.apk",
-   "sha256": "3a5aee8c7a6888c9bee84d5c7e66aa67c2ef5d1b78cc57dd704bdc4eaf04407d",
+   "code": 106,
+   "name": "2.51",
+   "file": "Nightdeck 2.51.apk",
+   "sha256": "3ce4d97f3bb5f2d0abd1d230d710352740bd0861d22769c1a3b5ce3f1e11c0e8",
    "notes": [
-    "Looks for updates after every start and wake-up"
+    "Shows what happened at the last switch-off of the car"
    ]
   },
   {
    "pkg": "app.cabinglow.lights",
-   "code": 23,
-   "name": "3.1",
-   "file": "CabinGlow 3.1.apk",
-   "sha256": "4da26e478e1c26724edd2cdbfd253f8793b9d32cc3eba1c124e722587e990837",
+   "code": 24,
+   "name": "3.2",
+   "file": "CabinGlow 3.2.apk",
+   "sha256": "1cdc2164f2baf6dc33302512d6e63120bc7e83b3487283244021c087196c67fa",
    "notes": [
-    "Needed for the darker strips in the evening"
+    "Keeps the plain colour after switching off, against the rainbow at the start",
+    "Gradient and beat are unchanged"
    ]
   }
  ]
