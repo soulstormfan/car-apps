@@ -2,13 +2,13 @@
  "apps": [
   {
    "pkg": "app.nightdeck.launcher",
-   "code": 113,
-   "name": "2.58",
-   "file": "Nightdeck 2.58.apk",
-   "sha256": "86a9402e5a45331559e75a432fb8276ba42621cb920db7a8dfe613f718c5dff1",
+   "code": 114,
+   "name": "2.59",
+   "file": "Nightdeck 2.59.apk",
+   "sha256": "84efd4bbfb066624fa34d27c945fc5041f3c34abcfbef4ef69b02b2b8403947a",
    "notes": [
-    "Phone: the old help window is gone, the sharing starts at once",
-    "Once shared, the sound stays shared through pauses and quiet songs"
+    "Flames along the screen edges when accelerating hard",
+    "Moving preview in the speedometer settings"
    ]
   },
   {
