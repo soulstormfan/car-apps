@@ -2,12 +2,13 @@
  "apps": [
   {
    "pkg": "app.nightdeck.launcher",
-   "code": 106,
-   "name": "2.51",
-   "file": "Nightdeck 2.51.apk",
-   "sha256": "3ce4d97f3bb5f2d0abd1d230d710352740bd0861d22769c1a3b5ce3f1e11c0e8",
+   "code": 107,
+   "name": "2.52",
+   "file": "Nightdeck 2.52.apk",
+   "sha256": "4ced1c86422fbbc07179b89f22425b831ce5aa65c1b76d40183b42d43ddc9f57",
    "notes": [
-    "Shows what happened at the last switch-off of the car"
+    "App updates come first in the settings, and are checked when you open them",
+    "Also checked whenever the internet comes back"
    ]
   },
   {
