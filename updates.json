@@ -2,12 +2,13 @@
  "apps": [
   {
    "pkg": "app.nightdeck.launcher",
-   "code": 101,
-   "name": "2.46",
-   "file": "Nightdeck 2.46.apk",
-   "sha256": "91b1f122b95907a1bd5a2a13ae3527b488e25d5fb7a9c27e341c514a94628b4e",
+   "code": 102,
+   "name": "2.47",
+   "file": "Nightdeck 2.47.apk",
+   "sha256": "bd3bc926aa8f923ed15268714008c96a70a318d7a38d6c442779355c14e90550",
    "notes": [
-    "Updates come by themselves now"
+    "First update that came by itself",
+    "The GitHub page is already filled in"
    ]
   },
   {
