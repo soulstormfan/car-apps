@@ -2,12 +2,14 @@
  "apps": [
   {
    "pkg": "app.nightdeck.launcher",
-   "code": 120,
-   "name": "2.65",
-   "file": "Nightdeck 2.65.apk",
-   "sha256": "b3e77d85a6af32015b2fbd2de4821096bda6ccf949823715f089acc53ae1b00d",
+   "code": 121,
+   "name": "2.66",
+   "file": "Nightdeck 2.66.apk",
+   "sha256": "9909f67b2d1a4e667f2ae96a4dcc2d0d6307092348aeb2c1b4f3ddae3bf32d29",
    "notes": [
-    "Flare: the song progress on the ring can be switched off. Settings, Visualizer, Song progress on the ring."
+    "New visualizer shape Clouds: clouds and sparkles that rise from below and light up with the bass, under the map or in the player. With Waze they fill the strip behind the icons.",
+    "They can also go behind every other shape there: Settings, Visualizer, Clouds and sparkles.",
+    "Flare: the song progress on the ring can be switched off."
    ]
   },
   {
