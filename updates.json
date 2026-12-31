@@ -2,13 +2,12 @@
  "apps": [
   {
    "pkg": "app.nightdeck.launcher",
-   "code": 104,
-   "name": "2.49",
-   "file": "Nightdeck 2.49.apk",
-   "sha256": "0f4feccb85c280fdf4ac57816351e0951ec1fe1b614031f7d8f1505db42414ce",
+   "code": 105,
+   "name": "2.50",
+   "file": "Nightdeck 2.50.apk",
+   "sha256": "3a5aee8c7a6888c9bee84d5c7e66aa67c2ef5d1b78cc57dd704bdc4eaf04407d",
    "notes": [
-    "Strips get darker with the evening, on top of the headlights",
-    "Settings, Cabin lights, LED strips darker by night"
+    "Looks for updates after every start and wake-up"
    ]
   },
   {
