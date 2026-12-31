@@ -1,0 +1,24 @@
+{
+ "apps": [
+  {
+   "pkg": "app.nightdeck.launcher",
+   "code": 101,
+   "name": "2.46",
+   "file": "Nightdeck 2.46.apk",
+   "sha256": "91b1f122b95907a1bd5a2a13ae3527b488e25d5fb7a9c27e341c514a94628b4e",
+   "notes": [
+    "Updates come by themselves now"
+   ]
+  },
+  {
+   "pkg": "app.cabinglow.lights",
+   "code": 22,
+   "name": "3.0",
+   "file": "CabinGlow 3.0.apk",
+   "sha256": "d9f44cf8e0ac6b04e60278dad1d668f5d2991a6e10956e3f12016025568f1f75",
+   "notes": [
+    "Normal brightness at the start"
+   ]
+  }
+ ]
+}
