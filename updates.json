@@ -2,13 +2,12 @@
  "apps": [
   {
    "pkg": "app.nightdeck.launcher",
-   "code": 116,
-   "name": "2.61",
-   "file": "Nightdeck 2.61.apk",
-   "sha256": "b42b9d5931bd2dc4832042a79b4abce4feeb20cb052427d47368e00451560fe8",
+   "code": 117,
+   "name": "2.62",
+   "file": "Nightdeck 2.62.apk",
+   "sha256": "d7cbe5de6285a0395b2efe165a571057957c2b84b14c13a785a7565e779e9489",
    "notes": [
-    "Nebula, Horizon, Flare and Aurora are now in the visualizer list with the other effects, so only one runs around the cover and nothing overlaps. Settings, Visualizer, last row.",
-    "Their clouds and sparkles can be set there too."
+    "Nebula, Horizon, Flare and Aurora: the clouds follow the bass. Dim while it is quiet, they light up with every hit, brightest with big bass."
    ]
   },
   {
