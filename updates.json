@@ -2,13 +2,13 @@
  "apps": [
   {
    "pkg": "app.nightdeck.launcher",
-   "code": 112,
-   "name": "2.57",
-   "file": "Nightdeck 2.57.apk",
-   "sha256": "a56edd6eaa4b0025e1236039dc869b42b89e8b2dd6b45e73e5408f9516d0e98b",
+   "code": 113,
+   "name": "2.58",
+   "file": "Nightdeck 2.58.apk",
+   "sha256": "86a9402e5a45331559e75a432fb8276ba42621cb920db7a8dfe613f718c5dff1",
    "notes": [
-    "On the phone: shares the sound by itself when the music cannot be read",
-    "The car reads the music normally and is never asked"
+    "Phone: the old help window is gone, the sharing starts at once",
+    "Once shared, the sound stays shared through pauses and quiet songs"
    ]
   },
   {
