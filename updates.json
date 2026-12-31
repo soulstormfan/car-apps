@@ -2,13 +2,12 @@
  "apps": [
   {
    "pkg": "app.nightdeck.launcher",
-   "code": 107,
-   "name": "2.52",
-   "file": "Nightdeck 2.52.apk",
-   "sha256": "4ced1c86422fbbc07179b89f22425b831ce5aa65c1b76d40183b42d43ddc9f57",
+   "code": 108,
+   "name": "2.53",
+   "file": "Nightdeck 2.53.apk",
+   "sha256": "05b20ec6984d609f651d7f3e782bcb2a79c0a96c5ef445b533151f74089d1ec3",
    "notes": [
-    "App updates come first in the settings, and are checked when you open them",
-    "Also checked whenever the internet comes back"
+    "Shows the version of CabinGlow the same way as its own"
    ]
   },
   {
