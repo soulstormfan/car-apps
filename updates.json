@@ -2,13 +2,13 @@
  "apps": [
   {
    "pkg": "app.nightdeck.launcher",
-   "code": 114,
-   "name": "2.59",
-   "file": "Nightdeck 2.59.apk",
-   "sha256": "84efd4bbfb066624fa34d27c945fc5041f3c34abcfbef4ef69b02b2b8403947a",
+   "code": 115,
+   "name": "2.60",
+   "file": "Nightdeck 2.60.apk",
+   "sha256": "209fcba03d4247935fe1bc10e72a37f68882a15865b6cda11c422c61c925d2be",
    "notes": [
-    "Flames along the screen edges when accelerating hard",
-    "Moving preview in the speedometer settings"
+    "New behind the cover: a ring of light with clouds and sparkles that follow the music, in the colours of the cover. The cover and everything else stay where they are.",
+    "Four styles: Nebula, Horizon, Flare (its ring shows how far the song is) and Aurora. Settings, Visualizer, Ring and space behind the cover."
    ]
   },
   {
