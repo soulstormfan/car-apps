@@ -2,12 +2,12 @@
  "apps": [
   {
    "pkg": "app.nightdeck.launcher",
-   "code": 122,
-   "name": "2.67",
-   "file": "Nightdeck 2.67.apk",
-   "sha256": "c0c76da5bb6727f8d521275998689c1778244b036c01b62a0f36015516d076a9",
+   "code": 123,
+   "name": "2.68",
+   "file": "Nightdeck 2.68.apk",
+   "sha256": "9e397b476b44979f6dd2aaa077855c63b2703ba239a3f7320d322956c2c118b9",
    "notes": [
-    "The clouds under the map are half as high, with smaller sparkles."
+    "The speedometer and its bar stand clearly in front of the visualizer, with a shadow round them. Can be switched off: Settings, Speedometer, Digits, Shadow."
    ]
   },
   {
