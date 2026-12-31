@@ -2,14 +2,12 @@
  "apps": [
   {
    "pkg": "app.nightdeck.launcher",
-   "code": 109,
-   "name": "2.54",
-   "file": "Nightdeck 2.54.apk",
-   "sha256": "5ede10724d8249daade1fd940223f428d467b10e9470aaf884aa2872780029c1",
+   "code": 110,
+   "name": "2.55",
+   "file": "Nightdeck 2.55.apk",
+   "sha256": "f5587549bb426908cc65a207414766a24adbeee72addb0bff2d351913034344d",
    "notes": [
-    "Speed bar in the main colour of the cover",
-    "Flames at the end of the bar when accelerating hard",
-    "Both in Settings, Speedometer"
+    "Cover goes grey while muted"
    ]
   },
   {
