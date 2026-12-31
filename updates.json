@@ -2,12 +2,13 @@
  "apps": [
   {
    "pkg": "app.nightdeck.launcher",
-   "code": 123,
-   "name": "2.68",
-   "file": "Nightdeck 2.68.apk",
-   "sha256": "9e397b476b44979f6dd2aaa077855c63b2703ba239a3f7320d322956c2c118b9",
+   "code": 124,
+   "name": "2.69",
+   "file": "Nightdeck 2.69.apk",
+   "sha256": "fc10906b355eb6a08dc39077552f3e389f73ad7614a4bc38f8d3e07e20f1f2a9",
    "notes": [
-    "The speedometer and its bar stand clearly in front of the visualizer, with a shadow round them. Can be switched off: Settings, Speedometer, Digits, Shadow."
+    "The visualizer under the map goes across the whole screen, behind the player as well. Settings, Visualizer, Across the whole screen.",
+    "Shadows under the player's buttons. Settings, Music player, Shadow under the buttons."
    ]
   },
   {
