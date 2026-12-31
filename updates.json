@@ -2,12 +2,12 @@
  "apps": [
   {
    "pkg": "app.nightdeck.launcher",
-   "code": 117,
-   "name": "2.62",
-   "file": "Nightdeck 2.62.apk",
-   "sha256": "d7cbe5de6285a0395b2efe165a571057957c2b84b14c13a785a7565e779e9489",
+   "code": 118,
+   "name": "2.63",
+   "file": "Nightdeck 2.63.apk",
+   "sha256": "a4d3605113e5a07c647403d28ea1a6e1b9191f0062ec522c43b98a51f7de2697",
    "notes": [
-    "Nebula, Horizon, Flare and Aurora: the clouds follow the bass. Dim while it is quiet, they light up with every hit, brightest with big bass."
+    "Nebula, Horizon, Flare and Aurora: the two colours of the cover slowly travel round it and change places, in the lines and in the clouds. The speed is in Settings, Visualizer, Clouds, sparkles, moving colours."
    ]
   },
   {
