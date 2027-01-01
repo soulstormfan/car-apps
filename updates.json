@@ -2,26 +2,24 @@
  "apps": [
   {
    "pkg": "app.nightdeck.launcher",
-   "code": 147,
-   "name": "2.92",
-   "file": "Nightdeck 2.92.apk",
-   "sha256": "ef62d6f6abd8016b8ca59d294e69808503c1eb71b7cbe2c45775ceeef71b0e61",
+   "code": 148,
+   "name": "2.93",
+   "file": "Nightdeck 2.93.apk",
+   "sha256": "3f176d5f7bc592661a5f9372626b40cdd2dfeff8457a70e392fd8025d8be2c66",
    "notes": [
-    "Cabin lights, new song: the strip fades to the new colour first, then the gradient opens and slides on",
-    "Switch for it: Cabin lights \u2192 Speed \u2192 Between songs: fade first, then slide"
+    "Cabin lights, new song: one calm fade to the new colour, then the sliding starts (needs CabinGlow 3.5)",
+    "The lights no longer show a wrong colour for a moment before the right one"
    ]
   },
   {
    "pkg": "app.cabinglow.lights",
-   "code": 26,
-   "name": "3.4",
-   "file": "CabinGlow 3.4.apk",
-   "sha256": "165f1eb469ef9bed9d21307098bd5919812acf04ec6ec013d1ee12de0d22c869",
+   "code": 27,
+   "name": "3.5",
+   "file": "CabinGlow 3.5.apk",
+   "sha256": "74d9cf978ba601dc53b79f59ead8bab9f5950f21a24da00d96f8cb2d288801fc",
    "notes": [
-    "No white at the start any more, unless a door is open",
-    "Start with a door open: fades to the door's white, stays until the door is closed, then fades to the cover's colours",
-    "Opening and closing a door fades too",
-    "Quick, smooth change between mute and volume"
+    "New song: all lights fade to the new colour as one, like with an open door. Only then the sliding colours are loaded, once, so the door strips no longer jump",
+    "Fewer commands to the lights"
    ]
   }
  ]
