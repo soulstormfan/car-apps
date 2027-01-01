@@ -2,14 +2,14 @@
  "apps": [
   {
    "pkg": "app.nightdeck.launcher",
-   "code": 131,
-   "name": "2.76",
-   "file": "Nightdeck 2.76.apk",
-   "sha256": "28678662186fd110e3231e143b914aeab0102f62d19ae52d8613881a0f9d7e2f",
+   "code": 132,
+   "name": "2.77",
+   "file": "Nightdeck 2.77.apk",
+   "sha256": "ae6aff5c7751d6055fd62457a7d27ed5bca6cd41dc2e8fb2bcdb2378351bfdae",
    "notes": [
-    "New light map in the car: it spares the graphics chip, whose crashes froze everything",
-    "Same look, with streets, route, radars and police",
-    "Play button: lighter in the middle, shadow only around it"
+    "Average speed zones: a green line at the left of the map from start to end, with your average and the distance left. Red when the average is over the limit",
+    "The road itself is no longer coloured",
+    "Brightness bars: they can no longer stay bright after a touch"
    ]
   },
   {
