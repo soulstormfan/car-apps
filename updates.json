@@ -2,13 +2,12 @@
  "apps": [
   {
    "pkg": "app.nightdeck.launcher",
-   "code": 141,
-   "name": "2.86",
-   "file": "Nightdeck 2.86.apk",
-   "sha256": "77d805ec8864616dd932cdc55e7e4e1b2b7e748d77afaf768e8430ea0a9b74a6",
+   "code": 142,
+   "name": "2.87",
+   "file": "Nightdeck 2.87.apk",
+   "sha256": "d3e9b927f9c3bf220340ceea43e3ca0dbd4a705fdd2dfeb63fd2fae82a5db25c",
    "notes": [
-    "Map: new pieces appear only when they are completely drawn, and everything behind them is dark, so it should not flash white",
-    "Android's own day and night recolouring is switched off for Nightdeck"
+    "Map: the route line and the street names no longer blink when the map changes its zoom with the speed"
    ]
   },
   {
