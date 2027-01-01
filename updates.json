@@ -2,15 +2,13 @@
  "apps": [
   {
    "pkg": "app.nightdeck.launcher",
-   "code": 154,
-   "name": "2.99",
-   "file": "Nightdeck 2.99.apk",
-   "sha256": "88286e81a50e16e5d71125eac3b239ca96280631639e68a1c071fbe5de7c45c9",
+   "code": 155,
+   "name": "3.0",
+   "file": "Nightdeck 3.0.apk",
+   "sha256": "b4e5a96773f27527796d22ba889224b7de11eb82a5381edaffe5001275422c42",
    "notes": [
-    "Lightning takes the cover's other colour: on a cloud in the first colour it strikes in the second one, and the other way round. Around the cover and under the map.",
-    "The harder and deeper the bass, the bigger and thicker the bolts, with more branches.",
-    "Clouds shine a little less, bolts a little more.",
-    "Bolts fade out at the edges instead of being cut off."
+    "Lightning around the cover: the clouds glow only close to the cover now. Their size stays the same.",
+    "When a bolt passes over a dark cloud or close to one, that cloud lights up and then fades again."
    ]
   },
   {
