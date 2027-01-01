@@ -2,15 +2,15 @@
  "apps": [
   {
    "pkg": "app.nightdeck.launcher",
-   "code": 128,
-   "name": "2.73",
-   "file": "Nightdeck 2.73.apk",
-   "sha256": "8be781762f7cf2f3e0926d7e64548cc4a28cf292beb006e579c0385a26df8aef",
+   "code": 129,
+   "name": "2.74",
+   "file": "Nightdeck 2.74.apk",
+   "sha256": "0dc1c4edb1a0b471d96a7eb6658ffdd2de7609da65502a84c41d687ff3b09e8a",
    "notes": [
-    "The map comes back by itself after going black, and uses much less graphics memory",
-    "Stronger shadow on the minutes, and a shadow under the song bar",
-    "New: move the visualizer under the map up and down (Settings, Visualizer)",
-    "Nothing changed in the LEDs"
+    "Music buttons no longer get smaller and smaller",
+    "LEDs: yellow becomes orange, and orange is a real orange (slider in Cabin lights, Colours)",
+    "The search for the music's sound no longer strains Android, a likely cause of the short freezes",
+    "Freezes are noted in Settings, Setup and test, Details"
    ]
   },
   {
