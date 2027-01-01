@@ -2,14 +2,13 @@
  "apps": [
   {
    "pkg": "app.nightdeck.launcher",
-   "code": 134,
-   "name": "2.79",
-   "file": "Nightdeck 2.79.apk",
-   "sha256": "78c65a5f9af3de4e44cb7fc22fc650bfee7150ecebdb0e4435695fd93b1d776a",
+   "code": 135,
+   "name": "2.80",
+   "file": "Nightdeck 2.80.apk",
+   "sha256": "e64357398887c82435091f9d5423348b2405370431d5340ddfb7ad907f8d53bd",
    "notes": [
-    "The line to your destination now stands at the right of the map. The green average speed line stays at the left",
-    "Stronger shadow around both lines, their markers and flags",
-    "Both lines show their numbers at the same time"
+    "Brightness and dim in the top bar stand apart in the middle of the screen. If there is no room, they move to the nearest free place with a wide gap",
+    "The switch for these percentages now stays on after a restart"
    ]
   },
   {
