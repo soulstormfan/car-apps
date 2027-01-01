@@ -2,13 +2,12 @@
  "apps": [
   {
    "pkg": "app.nightdeck.launcher",
-   "code": 155,
-   "name": "3.0",
-   "file": "Nightdeck 3.0.apk",
-   "sha256": "b4e5a96773f27527796d22ba889224b7de11eb82a5381edaffe5001275422c42",
+   "code": 156,
+   "name": "3.1",
+   "file": "Nightdeck 3.1.apk",
+   "sha256": "10e65108cdc136f5a8840fa77337c07ffe72b9bc9cd1e526a5aac0d52c961fd2",
    "notes": [
-    "Lightning around the cover: the clouds glow only close to the cover now. Their size stays the same.",
-    "When a bolt passes over a dark cloud or close to one, that cloud lights up and then fades again."
+    "Lightning around the cover reacts to high tones too: hi-hats, snares and sharp voices throw small thin bolts. The big ones still belong to the bass."
    ]
   },
   {
