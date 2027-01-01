@@ -2,16 +2,14 @@
  "apps": [
   {
    "pkg": "app.nightdeck.launcher",
-   "code": 133,
-   "name": "2.78",
-   "file": "Nightdeck 2.78.apk",
-   "sha256": "dd6e86dffff999e2ae83b0f8250296af8bf1eff09e480282ad92ef895c28d667",
+   "code": 134,
+   "name": "2.79",
+   "file": "Nightdeck 2.79.apk",
+   "sha256": "78c65a5f9af3de4e44cb7fc22fc650bfee7150ecebdb0e4435695fd93b1d776a",
    "notes": [
-    "Brightness: only a small faded sun next to the player. Tap it and both bars come up on a dark ground for a few seconds",
-    "New option: both percentages in the top bar (Settings, Brightness, The sliders)",
-    "A thin line at the left of the map shows how much of the way to your destination is done",
-    "Flat marker on that line and on the green average speed line",
-    "The speedometer no longer covers the arrival time"
+    "The line to your destination now stands at the right of the map. The green average speed line stays at the left",
+    "Stronger shadow around both lines, their markers and flags",
+    "Both lines show their numbers at the same time"
    ]
   },
   {
