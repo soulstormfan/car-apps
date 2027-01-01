@@ -2,13 +2,15 @@
  "apps": [
   {
    "pkg": "app.nightdeck.launcher",
-   "code": 127,
-   "name": "2.72",
-   "file": "Nightdeck 2.72.apk",
-   "sha256": "24f74584c8cff9a2ef6381d2c3ea180b4f3614ec5fcfb89e2f53bcf7143ec7a5",
+   "code": 128,
+   "name": "2.73",
+   "file": "Nightdeck 2.73.apk",
+   "sha256": "8be781762f7cf2f3e0926d7e64548cc4a28cf292beb006e579c0385a26df8aef",
    "notes": [
-    "Back to version 2.70, because the LEDs stayed off with 2.71",
-    "The headlight setting of the LEDs is put back as it was"
+    "The map comes back by itself after going black, and uses much less graphics memory",
+    "Stronger shadow on the minutes, and a shadow under the song bar",
+    "New: move the visualizer under the map up and down (Settings, Visualizer)",
+    "Nothing changed in the LEDs"
    ]
   },
   {
