@@ -2,14 +2,13 @@
  "apps": [
   {
    "pkg": "app.nightdeck.launcher",
-   "code": 126,
-   "name": "2.71",
-   "file": "Nightdeck 2.71.apk",
-   "sha256": "5863b012dc8cd593ee825a5ecb4b8a456c8ebc6d2307e34bb0124cd72e443c6f",
+   "code": 127,
+   "name": "2.72",
+   "file": "Nightdeck 2.72.apk",
+   "sha256": "24f74584c8cff9a2ef6381d2c3ea180b4f3614ec5fcfb89e2f53bcf7143ec7a5",
    "notes": [
-    "The map comes back by itself after sleep instead of staying black",
-    "LEDs keep following the cover art with the headlights on",
-    "Shadows under the song bar and the time"
+    "Back to version 2.70, because the LEDs stayed off with 2.71",
+    "The headlight setting of the LEDs is put back as it was"
    ]
   },
   {
