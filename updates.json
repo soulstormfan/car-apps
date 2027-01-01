@@ -2,12 +2,13 @@
  "apps": [
   {
    "pkg": "app.nightdeck.launcher",
-   "code": 137,
-   "name": "2.82",
-   "file": "Nightdeck 2.82.apk",
-   "sha256": "4c413ee614aaef79979f9edc17c559880ce315121e3cc517ee23f4c5997f81a2",
+   "code": 138,
+   "name": "2.83",
+   "file": "Nightdeck 2.83.apk",
+   "sha256": "41bfacebed4b6a22cecbe4797ae53ab386151045d364ee6061e1a0a9075dcbd3",
    "notes": [
-    "Headlight sign: works exactly as before 2.81 again, only its place is new (next to the brightness)",
+    "The player's buttons are as before 2.81 again, without the flash",
+    "Headlight sign: works as before 2.81, only its place is new (next to the brightness)",
     "Settings, Signs and clock, Headlight sign: shows the signal Nightdeck gets from the car"
    ]
   },
