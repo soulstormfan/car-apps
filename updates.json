@@ -2,13 +2,14 @@
  "apps": [
   {
    "pkg": "app.nightdeck.launcher",
-   "code": 135,
-   "name": "2.80",
-   "file": "Nightdeck 2.80.apk",
-   "sha256": "e64357398887c82435091f9d5423348b2405370431d5340ddfb7ad907f8d53bd",
+   "code": 136,
+   "name": "2.81",
+   "file": "Nightdeck 2.81.apk",
+   "sha256": "44bb8f1d53c0b0af1bf5b361eb773abe33b7d5440a7a3dbb61555d849cd8b875",
    "notes": [
-    "Brightness and dim in the top bar stand apart in the middle of the screen. If there is no room, they move to the nearest free place with a wide gap",
-    "The switch for these percentages now stays on after a restart"
+    "The headlight sign stands next to the brightness in the top bar: grey while the lights are off, green while they are on",
+    "The player's buttons flash in the two colours of the cover, on a touch and when a button of the car changes the music",
+    "Headlight sign settings moved to Signs and clock"
    ]
   },
   {
