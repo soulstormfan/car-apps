@@ -2,13 +2,16 @@
  "apps": [
   {
    "pkg": "app.nightdeck.launcher",
-   "code": 124,
-   "name": "2.69",
-   "file": "Nightdeck 2.69.apk",
-   "sha256": "fc10906b355eb6a08dc39077552f3e389f73ad7614a4bc38f8d3e07e20f1f2a9",
+   "code": 125,
+   "name": "2.70",
+   "file": "Nightdeck 2.70.apk",
+   "sha256": "f655b2e464a5f3423dbd9d833e16ca38229d3626b45c19beff579efd248ee9d6",
    "notes": [
-    "The visualizer under the map goes across the whole screen, behind the player as well. Settings, Visualizer, Across the whole screen.",
-    "Shadows under the player's buttons. Settings, Music player, Shadow under the buttons."
+    "Settings sorted into 15 clear sections, with a search field",
+    "New under App updates: LEDs on/off and Pause blinking",
+    "Every visualizer checked: no more overlapping strips, icons, sliders and bass bar",
+    "Clouds react to the bass also when the bass bar is off",
+    "New versions are found at once, without the delay of a few minutes"
    ]
   },
   {
