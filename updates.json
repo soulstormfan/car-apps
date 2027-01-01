@@ -2,23 +2,22 @@
  "apps": [
   {
    "pkg": "app.nightdeck.launcher",
-   "code": 143,
-   "name": "2.88",
-   "file": "Nightdeck 2.88.apk",
-   "sha256": "df7e09a6ac2ad579002622c3b748bac863a5bf828f97d03a4e3278286a919c89",
+   "code": 144,
+   "name": "2.89",
+   "file": "Nightdeck 2.89.apk",
+   "sha256": "eea966b853f60a2b876435b0275d3911249987ae3e4a720298450a114c4b43f3",
    "notes": [
-    "Settings, Cabin lights: the box at the top no longer covers the page"
+    "Cabin lights, When the car starts: a switch for CabinGlow's new \"Hide the controller's own rainbow\""
    ]
   },
   {
    "pkg": "app.cabinglow.lights",
-   "code": 24,
-   "name": "3.2",
-   "file": "CabinGlow 3.2.apk",
-   "sha256": "1cdc2164f2baf6dc33302512d6e63120bc7e83b3487283244021c087196c67fa",
+   "code": 25,
+   "name": "3.3",
+   "file": "CabinGlow 3.3.apk",
+   "sha256": "bc7ece0034d2aa129c3d3142b1f26387853a1bfdc7d7939eca7f455eadef57cd",
    "notes": [
-    "Keeps the plain colour after switching off, against the rainbow at the start",
-    "Gradient and beat are unchanged"
+    "The LED strips go nearly dark when the car is switched off. So the rainbow that the controller plays at the next start can hardly be seen"
    ]
   }
  ]
