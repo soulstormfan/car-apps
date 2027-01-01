@@ -2,13 +2,14 @@
  "apps": [
   {
    "pkg": "app.nightdeck.launcher",
-   "code": 152,
-   "name": "2.97",
-   "file": "Nightdeck 2.97.apk",
-   "sha256": "a9e83bbc8cb6178eced6dc670d4a6572376df045c0eb2c6c01ee5415ec4573a8",
+   "code": 153,
+   "name": "2.98",
+   "file": "Nightdeck 2.98.apk",
+   "sha256": "bbf979aeb6c0249f99783853ba03e53038351b1d117bdfa2df073132c30b5734",
    "notes": [
-    "Visualizer: new shape Lightning around the cover. Bolts shoot out with the bass, small sparks crawl round the ring",
-    "Visualizer: new shape Thunderstorm under the map or below the player. Thunderclouds, bolts and rain"
+    "New: Car mode or Phone mode, Settings \u2192 Setup and test. In Phone mode a button at the right of the map shares the sound with the visualizer",
+    "On a phone it is noticed after 5 seconds that no sound can be heard; it took up to 3 minutes since 2.94",
+    "Thunderstorm: without rain"
    ]
   },
   {
