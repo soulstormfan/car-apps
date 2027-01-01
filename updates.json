@@ -2,13 +2,13 @@
  "apps": [
   {
    "pkg": "app.nightdeck.launcher",
-   "code": 149,
-   "name": "2.94",
-   "file": "Nightdeck 2.94.apk",
-   "sha256": "87f8c741b65b7240efc8bd9e7e4d04e3f6b0a4955d0374c3c112c2360c29cbf2",
+   "code": 150,
+   "name": "2.95",
+   "file": "Nightdeck 2.95.apk",
+   "sha256": "573ce5bfbaaa21b2b75fd924be86fbd4d5da22c3d15a62a2ff336a37ffc1a442",
    "notes": [
-    "Visualizer: looks for the music's sound much more gently. The long search and the equalizer, which can make the music stutter, no longer start by themselves",
-    "Setup and test \u2192 Details: the list of freezes also shows what happened just before, and why the app restarted"
+    "New: Settings \u2192 Setup and test \u2192 Details \u2192 Show report. Nightdeck keeps a diary of freezes, memory, graphics and sound, and shows it as codes for one photo",
+    "Nothing is sent by itself. No places, song names or passwords are in it"
    ]
   },
   {
