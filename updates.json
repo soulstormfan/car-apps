@@ -2,14 +2,12 @@
  "apps": [
   {
    "pkg": "app.nightdeck.launcher",
-   "code": 138,
-   "name": "2.83",
-   "file": "Nightdeck 2.83.apk",
-   "sha256": "41bfacebed4b6a22cecbe4797ae53ab386151045d364ee6061e1a0a9075dcbd3",
+   "code": 139,
+   "name": "2.84",
+   "file": "Nightdeck 2.84.apk",
+   "sha256": "77333a8e5501248a1dfcc5ec4532f8687c6ea8660ba1f142e5da2e591922ea8c",
    "notes": [
-    "The player's buttons are as before 2.81 again, without the flash",
-    "Headlight sign: works as before 2.81, only its place is new (next to the brightness)",
-    "Settings, Signs and clock, Headlight sign: shows the signal Nightdeck gets from the car"
+    "Back and next: if the music app stops at the start of the song although it was playing, Nightdeck tells it to play on"
    ]
   },
   {
