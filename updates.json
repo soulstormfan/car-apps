@@ -2,12 +2,13 @@
  "apps": [
   {
    "pkg": "app.nightdeck.launcher",
-   "code": 140,
-   "name": "2.85",
-   "file": "Nightdeck 2.85.apk",
-   "sha256": "3db97f1cf483d34dff1b3d26963333bfc16cdf1ffeccc9576e14d4f5922be603",
+   "code": 141,
+   "name": "2.86",
+   "file": "Nightdeck 2.86.apk",
+   "sha256": "77d805ec8864616dd932cdc55e7e4e1b2b7e748d77afaf768e8430ea0a9b74a6",
    "notes": [
-    "The headlight sign shows on the phone too, always grey there because a phone gets no signal from the lights"
+    "Map: new pieces appear only when they are completely drawn, and everything behind them is dark, so it should not flash white",
+    "Android's own day and night recolouring is switched off for Nightdeck"
    ]
   },
   {
