@@ -2,12 +2,12 @@
  "apps": [
   {
    "pkg": "app.nightdeck.launcher",
-   "code": 139,
-   "name": "2.84",
-   "file": "Nightdeck 2.84.apk",
-   "sha256": "77333a8e5501248a1dfcc5ec4532f8687c6ea8660ba1f142e5da2e591922ea8c",
+   "code": 140,
+   "name": "2.85",
+   "file": "Nightdeck 2.85.apk",
+   "sha256": "3db97f1cf483d34dff1b3d26963333bfc16cdf1ffeccc9576e14d4f5922be603",
    "notes": [
-    "Back and next: if the music app stops at the start of the song although it was playing, Nightdeck tells it to play on"
+    "The headlight sign shows on the phone too, always grey there because a phone gets no signal from the lights"
    ]
   },
   {
