@@ -2,14 +2,15 @@
  "apps": [
   {
    "pkg": "app.nightdeck.launcher",
-   "code": 153,
-   "name": "2.98",
-   "file": "Nightdeck 2.98.apk",
-   "sha256": "bbf979aeb6c0249f99783853ba03e53038351b1d117bdfa2df073132c30b5734",
+   "code": 154,
+   "name": "2.99",
+   "file": "Nightdeck 2.99.apk",
+   "sha256": "88286e81a50e16e5d71125eac3b239ca96280631639e68a1c071fbe5de7c45c9",
    "notes": [
-    "New: Car mode or Phone mode, Settings \u2192 Setup and test. In Phone mode a button at the right of the map shares the sound with the visualizer",
-    "On a phone it is noticed after 5 seconds that no sound can be heard; it took up to 3 minutes since 2.94",
-    "Thunderstorm: without rain"
+    "Lightning takes the cover's other colour: on a cloud in the first colour it strikes in the second one, and the other way round. Around the cover and under the map.",
+    "The harder and deeper the bass, the bigger and thicker the bolts, with more branches.",
+    "Clouds shine a little less, bolts a little more.",
+    "Bolts fade out at the edges instead of being cut off."
    ]
   },
   {
