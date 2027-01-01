@@ -2,14 +2,16 @@
  "apps": [
   {
    "pkg": "app.nightdeck.launcher",
-   "code": 132,
-   "name": "2.77",
-   "file": "Nightdeck 2.77.apk",
-   "sha256": "ae6aff5c7751d6055fd62457a7d27ed5bca6cd41dc2e8fb2bcdb2378351bfdae",
+   "code": 133,
+   "name": "2.78",
+   "file": "Nightdeck 2.78.apk",
+   "sha256": "dd6e86dffff999e2ae83b0f8250296af8bf1eff09e480282ad92ef895c28d667",
    "notes": [
-    "Average speed zones: a green line at the left of the map from start to end, with your average and the distance left. Red when the average is over the limit",
-    "The road itself is no longer coloured",
-    "Brightness bars: they can no longer stay bright after a touch"
+    "Brightness: only a small faded sun next to the player. Tap it and both bars come up on a dark ground for a few seconds",
+    "New option: both percentages in the top bar (Settings, Brightness, The sliders)",
+    "A thin line at the left of the map shows how much of the way to your destination is done",
+    "Flat marker on that line and on the green average speed line",
+    "The speedometer no longer covers the arrival time"
    ]
   },
   {
