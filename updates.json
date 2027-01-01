@@ -2,12 +2,13 @@
  "apps": [
   {
    "pkg": "app.nightdeck.launcher",
-   "code": 156,
-   "name": "3.1",
-   "file": "Nightdeck 3.1.apk",
-   "sha256": "10e65108cdc136f5a8840fa77337c07ffe72b9bc9cd1e526a5aac0d52c961fd2",
+   "code": 157,
+   "name": "3.2",
+   "file": "Nightdeck 3.2.apk",
+   "sha256": "30db584f91f92b121a1cd25158a433961d68649c07767094950066d6dea7649f",
    "notes": [
-    "Lightning around the cover reacts to high tones too: hi-hats, snares and sharp voices throw small thin bolts. The big ones still belong to the bass."
+    "Horizon is new: the lines grow out of the ring round the cover, so there is no gap at the sides any more.",
+    "Every beat starts at the cover and runs out to both sides as a wave, with a light on the middle line."
    ]
   },
   {
