@@ -2,13 +2,13 @@
  "apps": [
   {
    "pkg": "app.nightdeck.launcher",
-   "code": 150,
-   "name": "2.95",
-   "file": "Nightdeck 2.95.apk",
-   "sha256": "573ce5bfbaaa21b2b75fd924be86fbd4d5da22c3d15a62a2ff336a37ffc1a442",
+   "code": 151,
+   "name": "2.96",
+   "file": "Nightdeck 2.96.apk",
+   "sha256": "2c6483559538ddbcb1d476ad244549e79afc9dcfe1934f06874f97330e27a858",
    "notes": [
-    "New: Settings \u2192 Setup and test \u2192 Details \u2192 Show report. Nightdeck keeps a diary of freezes, memory, graphics and sound, and shows it as codes for one photo",
-    "Nothing is sent by itself. No places, song names or passwords are in it"
+    "Report as a full .txt file: Settings \u2192 Setup and test \u2192 Details \u2192 Save as .txt",
+    "In the car: a new .txt file at every car start records the whole drive, in Downloads, folder Nightdeck. The newest 12 stay. It can be switched off on the same page"
    ]
   },
   {
