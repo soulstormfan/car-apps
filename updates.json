@@ -2,15 +2,14 @@
  "apps": [
   {
    "pkg": "app.nightdeck.launcher",
-   "code": 129,
-   "name": "2.74",
-   "file": "Nightdeck 2.74.apk",
-   "sha256": "0dc1c4edb1a0b471d96a7eb6658ffdd2de7609da65502a84c41d687ff3b09e8a",
+   "code": 130,
+   "name": "2.75",
+   "file": "Nightdeck 2.75.apk",
+   "sha256": "8a7b869aa7c52e1ddb3d39cf153940957a89d1fe2b38285ee5d009888572e11a",
    "notes": [
-    "Music buttons no longer get smaller and smaller",
-    "LEDs: yellow becomes orange, and orange is a real orange (slider in Cabin lights, Colours)",
-    "The search for the music's sound no longer strains Android, a likely cause of the short freezes",
-    "Freezes are noted in Settings, Setup and test, Details"
+    "Copying settings: each device keeps its own LED settings and icons",
+    "The brightness bars rest at 50% until you touch them",
+    "Much stronger shadows behind the music buttons"
    ]
   },
   {
