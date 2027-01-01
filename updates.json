@@ -2,23 +2,27 @@
  "apps": [
   {
    "pkg": "app.nightdeck.launcher",
-   "code": 145,
-   "name": "2.90",
-   "file": "Nightdeck 2.90.apk",
-   "sha256": "bef0d5b076457bbb19609351d90081fcee3642a630e06b9082c16ab84455fed2",
+   "code": 146,
+   "name": "2.91",
+   "file": "Nightdeck 2.91.apk",
+   "sha256": "c8ee49e16758ee352a65376f15715f72de832f2b3fc54801a1e54eada5db63de",
    "notes": [
-    "Map: no longer empty after the car has slept. Its pictures now come back by themselves when the graphics chip has lost them",
-    "The map moves more smoothly"
+    "Cabin lights: quick, smooth change between mute and volume (needs CabinGlow 3.4)",
+    "Cabin lights \u2192 When a door is open: new switch \"Soft changes\"",
+    "Cabin lights \u2192 Start animation: shows how the last start of the car went"
    ]
   },
   {
    "pkg": "app.cabinglow.lights",
-   "code": 25,
-   "name": "3.3",
-   "file": "CabinGlow 3.3.apk",
-   "sha256": "bc7ece0034d2aa129c3d3142b1f26387853a1bfdc7d7939eca7f455eadef57cd",
+   "code": 26,
+   "name": "3.4",
+   "file": "CabinGlow 3.4.apk",
+   "sha256": "165f1eb469ef9bed9d21307098bd5919812acf04ec6ec013d1ee12de0d22c869",
    "notes": [
-    "The LED strips go nearly dark when the car is switched off. So the rainbow that the controller plays at the next start can hardly be seen"
+    "No white at the start any more, unless a door is open",
+    "Start with a door open: fades to the door's white, stays until the door is closed, then fades to the cover's colours",
+    "Opening and closing a door fades too",
+    "Quick, smooth change between mute and volume"
    ]
   }
  ]
