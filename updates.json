@@ -2,12 +2,12 @@
  "apps": [
   {
    "pkg": "app.nightdeck.launcher",
-   "code": 142,
-   "name": "2.87",
-   "file": "Nightdeck 2.87.apk",
-   "sha256": "d3e9b927f9c3bf220340ceea43e3ca0dbd4a705fdd2dfeb63fd2fae82a5db25c",
+   "code": 143,
+   "name": "2.88",
+   "file": "Nightdeck 2.88.apk",
+   "sha256": "df7e09a6ac2ad579002622c3b748bac863a5bf828f97d03a4e3278286a919c89",
    "notes": [
-    "Map: the route line and the street names no longer blink when the map changes its zoom with the speed"
+    "Settings, Cabin lights: the box at the top no longer covers the page"
    ]
   },
   {
