@@ -19,7 +19,7 @@
    "sha256": "74d9cf978ba601dc53b79f59ead8bab9f5950f21a24da00d96f8cb2d288801fc",
    "notes": [
     "New song: all lights fade to the new colour as one, like with an open door. Only then the sliding colours are loaded, once, so the door strips no longer jump",
-    "Fewer commands to the lights"
+    "The sliding colours are no longer changed while they run"
    ]
   }
  ]
