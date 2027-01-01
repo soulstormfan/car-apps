@@ -2,13 +2,13 @@
  "apps": [
   {
    "pkg": "app.nightdeck.launcher",
-   "code": 151,
-   "name": "2.96",
-   "file": "Nightdeck 2.96.apk",
-   "sha256": "2c6483559538ddbcb1d476ad244549e79afc9dcfe1934f06874f97330e27a858",
+   "code": 152,
+   "name": "2.97",
+   "file": "Nightdeck 2.97.apk",
+   "sha256": "a9e83bbc8cb6178eced6dc670d4a6572376df045c0eb2c6c01ee5415ec4573a8",
    "notes": [
-    "Report as a full .txt file: Settings \u2192 Setup and test \u2192 Details \u2192 Save as .txt",
-    "In the car: a new .txt file at every car start records the whole drive, in Downloads, folder Nightdeck. The newest 12 stay. It can be switched off on the same page"
+    "Visualizer: new shape Lightning around the cover. Bolts shoot out with the bass, small sparks crawl round the ring",
+    "Visualizer: new shape Thunderstorm under the map or below the player. Thunderclouds, bolts and rain"
    ]
   },
   {
