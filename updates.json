@@ -2,12 +2,13 @@
  "apps": [
   {
    "pkg": "app.nightdeck.launcher",
-   "code": 144,
-   "name": "2.89",
-   "file": "Nightdeck 2.89.apk",
-   "sha256": "eea966b853f60a2b876435b0275d3911249987ae3e4a720298450a114c4b43f3",
+   "code": 145,
+   "name": "2.90",
+   "file": "Nightdeck 2.90.apk",
+   "sha256": "bef0d5b076457bbb19609351d90081fcee3642a630e06b9082c16ab84455fed2",
    "notes": [
-    "Cabin lights, When the car starts: a switch for CabinGlow's new \"Hide the controller's own rainbow\""
+    "Map: no longer empty after the car has slept. Its pictures now come back by themselves when the graphics chip has lost them",
+    "The map moves more smoothly"
    ]
   },
   {
