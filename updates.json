@@ -2,14 +2,14 @@
  "apps": [
   {
    "pkg": "app.nightdeck.launcher",
-   "code": 130,
-   "name": "2.75",
-   "file": "Nightdeck 2.75.apk",
-   "sha256": "8a7b869aa7c52e1ddb3d39cf153940957a89d1fe2b38285ee5d009888572e11a",
+   "code": 131,
+   "name": "2.76",
+   "file": "Nightdeck 2.76.apk",
+   "sha256": "28678662186fd110e3231e143b914aeab0102f62d19ae52d8613881a0f9d7e2f",
    "notes": [
-    "Copying settings: each device keeps its own LED settings and icons",
-    "The brightness bars rest at 50% until you touch them",
-    "Much stronger shadows behind the music buttons"
+    "New light map in the car: it spares the graphics chip, whose crashes froze everything",
+    "Same look, with streets, route, radars and police",
+    "Play button: lighter in the middle, shadow only around it"
    ]
   },
   {
