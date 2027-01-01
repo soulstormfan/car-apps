@@ -2,14 +2,13 @@
  "apps": [
   {
    "pkg": "app.nightdeck.launcher",
-   "code": 146,
-   "name": "2.91",
-   "file": "Nightdeck 2.91.apk",
-   "sha256": "c8ee49e16758ee352a65376f15715f72de832f2b3fc54801a1e54eada5db63de",
+   "code": 147,
+   "name": "2.92",
+   "file": "Nightdeck 2.92.apk",
+   "sha256": "ef62d6f6abd8016b8ca59d294e69808503c1eb71b7cbe2c45775ceeef71b0e61",
    "notes": [
-    "Cabin lights: quick, smooth change between mute and volume (needs CabinGlow 3.4)",
-    "Cabin lights \u2192 When a door is open: new switch \"Soft changes\"",
-    "Cabin lights \u2192 Start animation: shows how the last start of the car went"
+    "Cabin lights, new song: the strip fades to the new colour first, then the gradient opens and slides on",
+    "Switch for it: Cabin lights \u2192 Speed \u2192 Between songs: fade first, then slide"
    ]
   },
   {
