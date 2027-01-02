@@ -2,16 +2,15 @@
  "apps": [
   {
    "pkg": "app.nightdeck.launcher",
-   "code": 165,
-   "name": "4.0",
-   "file": "Nightdeck 4.0.apk",
-   "sha256": "f20c3930a4147e1d4c98f156daa8ea6232ce392f1b20bfdc9d733f693be1d643",
+   "code": 166,
+   "name": "4.1",
+   "file": "Nightdeck 4.1.apk",
+   "sha256": "3d6535cdb00de9e9052df3a21078de190b53a1136b3d72cba9c4564948841558",
    "notes": [
-    "A light ring around the cover flares with every bass hit, in all visualizers around the cover. Galaxy lights up like a bursting star, Tesla glows much more.",
-    "Mandala is new: mirrored strings of glowing beads that fly outwards and take a new figure with every hit.",
-    "Tesla rains sparks: the bigger the bass, the more. Behind it are plasma threads, behind Ring of light a spinning mist, behind Ring fog that its lamps light up.",
-    "Tunnel turns slowly left with calm music and right with fast, bassy music, and shakes with the bass.",
-    "Change by itself: choose whether the player's visualizer, the map's or both change. It starts with the player only."
+    "Horizon is new: three waves of light for bass, middle and high tones flow out of the cover to both sides, mirrored below as on water. The cover stays free.",
+    "Tunnel leaves a trail, and its rows turn slower the farther they are from the cover, like a whirl.",
+    "Galaxy fades away softly at its borders and corners.",
+    "Tesla stays dim while there is no bass and flares up with every hit."
    ]
   },
   {
