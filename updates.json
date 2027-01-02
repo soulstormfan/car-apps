@@ -2,15 +2,14 @@
  "apps": [
   {
    "pkg": "app.nightdeck.launcher",
-   "code": 166,
-   "name": "4.1",
-   "file": "Nightdeck 4.1.apk",
-   "sha256": "3d6535cdb00de9e9052df3a21078de190b53a1136b3d72cba9c4564948841558",
+   "code": 167,
+   "name": "4.2",
+   "file": "Nightdeck 4.2.apk",
+   "sha256": "35c292242b1820157dd79dd69bee48c6510fbc9c910a6a0c18148566999b8686",
    "notes": [
-    "Horizon is new: three waves of light for bass, middle and high tones flow out of the cover to both sides, mirrored below as on water. The cover stays free.",
-    "Tunnel leaves a trail, and its rows turn slower the farther they are from the cover, like a whirl.",
-    "Galaxy fades away softly at its borders and corners.",
-    "Tesla stays dim while there is no bass and flares up with every hit."
+    "Fixed: the visualizer around the cover could disappear when a song was skipped or a shape was picked while it was changing by itself",
+    "New visualizer: Plasma. A web of light with glowing knots, fine threads and smoke that reaches over the edge of the cover; bass blows it up and makes it shine",
+    "Tesla: long winding bolts that come less often, a rope-like ring, light rays, and less shine"
    ]
   },
   {
