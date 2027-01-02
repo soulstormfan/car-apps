@@ -2,13 +2,14 @@
  "apps": [
   {
    "pkg": "app.nightdeck.launcher",
-   "code": 169,
-   "name": "4.4",
-   "file": "Nightdeck 4.4.apk",
-   "sha256": "d62a51508d5c9df76465c71bbfe39830865810a86ee94553fa253db74255ca4c",
+   "code": 170,
+   "name": "4.5",
+   "file": "Nightdeck 4.5.apk",
+   "sha256": "1fc42b8e2e3c9748757664444f08eae82f7bd1f2ad7ea6fc145ce2e5242ba67a",
    "notes": [
-    "Mandala: hits much harder. Every beat throws a wave of light off the cover that travels outwards through the pattern; spin and speed stay as they were",
-    "The cover shakes again with Mandala too"
+    "Map visualizers: drawn in a much lighter way, so bars, mirrored, blocks, dots and the others should no longer lag",
+    "Mandala and all round visualizers: far less work for the graphics chip, against the freezes of several seconds",
+    "The report now says how many pictures a second each visualizer makes"
    ]
   },
   {
