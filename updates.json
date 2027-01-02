@@ -2,19 +2,12 @@
  "apps": [
   {
    "pkg": "app.nightdeck.launcher",
-   "code": 159,
-   "name": "3.4",
-   "file": "Nightdeck 3.4.apk",
-   "sha256": "c9bfa336dd6bc656b1674f7e38aa746f992c3f28c2e8674b8a1ae3da696fb43e",
+   "code": 160,
+   "name": "3.5",
+   "file": "Nightdeck 3.5.apk",
+   "sha256": "8f57bf6acff9561754c9c3370aa81e2cd512d4846a4d1ba9c7006ca1e30128b7",
    "notes": [
-    "Five new visualizers: Landscape, Liquid and Fountain as a strip, Echo rings and Orbit around the cover.",
-    "The thunderstorm under the map is now an electric arc along the whole strip. Bolts still grow with the bass and take the other colour.",
-    "The styles around the cover may now pass in front of it: bolts run across it, rings start in its middle. At least half of the cover stays visible. Switch: Visualizer, Also in front of the cover.",
-    "Less lag: the glow no longer copies the finished picture, heavy styles are drawn with less work, and if the unit cannot keep up, the visualizer draws itself a little coarser.",
-    "The cover can shake from big bass: Music player, Cover and layout.",
-    "Eight new changes of the cover: Circle opens, Cube, Whirl, Drop, Mosaic, Blinds, Shatter, Glitch.",
-    "Line, Dots and Wave have more depth.",
-    "Small things: the settings menu fits the car's screen exactly, and the speed limit sign no longer touches the turn arrow."
+    "Lightning: bolts now only run over the edge of the cover. Its middle always stays free."
    ]
   },
   {
