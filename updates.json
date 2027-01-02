@@ -2,14 +2,13 @@
  "apps": [
   {
    "pkg": "app.nightdeck.launcher",
-   "code": 170,
-   "name": "4.5",
-   "file": "Nightdeck 4.5.apk",
-   "sha256": "1fc42b8e2e3c9748757664444f08eae82f7bd1f2ad7ea6fc145ce2e5242ba67a",
+   "code": 171,
+   "name": "4.6",
+   "file": "Nightdeck 4.6.apk",
+   "sha256": "5d772d200cff8e9150014155286ab46b2c77586faa8bab034451455b309ae12e",
    "notes": [
-    "Map visualizers: drawn in a much lighter way, so bars, mirrored, blocks, dots and the others should no longer lag",
-    "Mandala and all round visualizers: far less work for the graphics chip, against the freezes of several seconds",
-    "The report now says how many pictures a second each visualizer makes"
+    "Visualizers run lighter still: the one under the map is drawn once and no longer a second time behind the player, and its glow is part of the same picture",
+    "Round visualizers a little lighter too; the look stays the same"
    ]
   },
   {
