@@ -2,15 +2,16 @@
  "apps": [
   {
    "pkg": "app.nightdeck.launcher",
-   "code": 164,
-   "name": "3.9",
-   "file": "Nightdeck 3.9.apk",
-   "sha256": "ea24033b2fe110471b98b5b6093e18fb1c2a66b7b2f9bd1f4c4746185e848dda",
+   "code": 165,
+   "name": "4.0",
+   "file": "Nightdeck 4.0.apk",
+   "sha256": "f20c3930a4147e1d4c98f156daa8ea6232ce392f1b20bfdc9d733f693be1d643",
    "notes": [
-    "Six new visualizers around the cover: Tesla, Laser, Mandala, Crystal, Tunnel and Galaxy.",
-    "Ring and Ring of light are new: bars with two lamps and light beams, and glowing arcs that fly apart with the bass.",
-    "Aurora answers the bass: the rays shoot up and the curtains swing. Orbit is thrown outwards by every hit.",
-    "Change by itself: choose which visualizers take part."
+    "A light ring around the cover flares with every bass hit, in all visualizers around the cover. Galaxy lights up like a bursting star, Tesla glows much more.",
+    "Mandala is new: mirrored strings of glowing beads that fly outwards and take a new figure with every hit.",
+    "Tesla rains sparks: the bigger the bass, the more. Behind it are plasma threads, behind Ring of light a spinning mist, behind Ring fog that its lamps light up.",
+    "Tunnel turns slowly left with calm music and right with fast, bassy music, and shakes with the bass.",
+    "Change by itself: choose whether the player's visualizer, the map's or both change. It starts with the player only."
    ]
   },
   {
