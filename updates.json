@@ -2,12 +2,14 @@
  "apps": [
   {
    "pkg": "app.nightdeck.launcher",
-   "code": 161,
-   "name": "3.6",
-   "file": "Nightdeck 3.6.apk",
-   "sha256": "329c8b27cbbbd1d2f3fdf8f0f470d693f4863bef08c2dc5dfe0bdb2f122277d0",
+   "code": 162,
+   "name": "3.7",
+   "file": "Nightdeck 3.7.apk",
+   "sha256": "2d7278c91e09f6d5eace93bbad4ee9626161f3e18a388c2510e4433ab4d9bdef",
    "notes": [
-    "Lightning, Wave, Line and Electric arc need less work to draw, with the same look."
+    "New visualizer around the cover: Flames. Every tone has its own flames, bass on top, middle tones at the sides, high tones below. The louder, the higher and brighter.",
+    "Hard bass makes the fire explode around the cover, with sparks and grey smoke.",
+    "Smoke, sparkles and the height of the flames can be set in Settings, Visualizer."
    ]
   },
   {
