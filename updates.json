@@ -2,15 +2,19 @@
  "apps": [
   {
    "pkg": "app.nightdeck.launcher",
-   "code": 158,
-   "name": "3.3",
-   "file": "Nightdeck 3.3.apk",
-   "sha256": "2730a154b9d0390204851e0286476f967f53a435dd2dbc30d7834aa0b37d16d9",
+   "code": 159,
+   "name": "3.4",
+   "file": "Nightdeck 3.4.apk",
+   "sha256": "c9bfa336dd6bc656b1674f7e38aa746f992c3f28c2e8674b8a1ae3da696fb43e",
    "notes": [
-    "Grey, black and white covers: two random colours for the visualizer and the lights, in a random ratio from 10/90 to 90/10.",
-    "Covers with at least a little colour: that colour comes first, a random one takes 10 to 30 % in place of grey, black and white.",
-    "Never together: yellow and purple, red and blue, red and green, blue and orange, pale yellow and pale blue. No pink, and yellow becomes a golden orange.",
-    "The door lights: a running pattern is no longer changed directly when the next song has similar colours, which could make it jump."
+    "Five new visualizers: Landscape, Liquid and Fountain as a strip, Echo rings and Orbit around the cover.",
+    "The thunderstorm under the map is now an electric arc along the whole strip. Bolts still grow with the bass and take the other colour.",
+    "The styles around the cover may now pass in front of it: bolts run across it, rings start in its middle. At least half of the cover stays visible. Switch: Visualizer, Also in front of the cover.",
+    "Less lag: the glow no longer copies the finished picture, heavy styles are drawn with less work, and if the unit cannot keep up, the visualizer draws itself a little coarser.",
+    "The cover can shake from big bass: Music player, Cover and layout.",
+    "Eight new changes of the cover: Circle opens, Cube, Whirl, Drop, Mosaic, Blinds, Shatter, Glitch.",
+    "Line, Dots and Wave have more depth.",
+    "Small things: the settings menu fits the car's screen exactly, and the speed limit sign no longer touches the turn arrow."
    ]
   },
   {
