@@ -2,14 +2,14 @@
  "apps": [
   {
    "pkg": "app.nightdeck.launcher",
-   "code": 162,
-   "name": "3.7",
-   "file": "Nightdeck 3.7.apk",
-   "sha256": "2d7278c91e09f6d5eace93bbad4ee9626161f3e18a388c2510e4433ab4d9bdef",
+   "code": 163,
+   "name": "3.8",
+   "file": "Nightdeck 3.8.apk",
+   "sha256": "bcccaf8094047c55da4d1b2c918d21632a884901e1ab2f4098bff188a6bfc131",
    "notes": [
-    "New visualizer around the cover: Flames. Every tone has its own flames, bass on top, middle tones at the sides, high tones below. The louder, the higher and brighter.",
-    "Hard bass makes the fire explode around the cover, with sparks and grey smoke.",
-    "Smoke, sparkles and the height of the flames can be set in Settings, Visualizer."
+    "Random visualizer: another one comes by itself after every 3 songs, or after as many as you choose. Settings, Visualizer, Change by itself.",
+    "Aurora is new: real northern lights that hang in curtains behind the cover, with rays and a bright lower edge. It also needs much less work to draw.",
+    "Ring of light is new: fine lines woven round the cover like a light painting, with running lights and sparks."
    ]
   },
   {
