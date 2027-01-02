@@ -2,14 +2,13 @@
  "apps": [
   {
    "pkg": "app.nightdeck.launcher",
-   "code": 167,
-   "name": "4.2",
-   "file": "Nightdeck 4.2.apk",
-   "sha256": "35c292242b1820157dd79dd69bee48c6510fbc9c910a6a0c18148566999b8686",
+   "code": 168,
+   "name": "4.3",
+   "file": "Nightdeck 4.3.apk",
+   "sha256": "0dc4816442808de6ca67aa8ee4f11a088be0778746443c56236f9a0c89c7ed27",
    "notes": [
-    "Fixed: the visualizer around the cover could disappear when a song was skipped or a shape was picked while it was changing by itself",
-    "New visualizer: Plasma. A web of light with glowing knots, fine threads and smoke that reaches over the edge of the cover; bass blows it up and makes it shine",
-    "Tesla: long winding bolts that come less often, a rope-like ring, light rays, and less shine"
+    "Plasma: flows out from the middle of the cover, where it is see-through, over the edge and on behind it; colour gradient; expands more; follows quiet music too",
+    "Mandala: calm now. It always moves slowly, the bass only makes it brighter and lets it sparkle; flowers of two strings in both colours"
    ]
   },
   {
