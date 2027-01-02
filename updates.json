@@ -2,12 +2,12 @@
  "apps": [
   {
    "pkg": "app.nightdeck.launcher",
-   "code": 160,
-   "name": "3.5",
-   "file": "Nightdeck 3.5.apk",
-   "sha256": "8f57bf6acff9561754c9c3370aa81e2cd512d4846a4d1ba9c7006ca1e30128b7",
+   "code": 161,
+   "name": "3.6",
+   "file": "Nightdeck 3.6.apk",
+   "sha256": "329c8b27cbbbd1d2f3fdf8f0f470d693f4863bef08c2dc5dfe0bdb2f122277d0",
    "notes": [
-    "Lightning: bolts now only run over the edge of the cover. Its middle always stays free."
+    "Lightning, Wave, Line and Electric arc need less work to draw, with the same look."
    ]
   },
   {
