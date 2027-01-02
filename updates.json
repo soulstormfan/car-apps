@@ -2,13 +2,13 @@
  "apps": [
   {
    "pkg": "app.nightdeck.launcher",
-   "code": 168,
-   "name": "4.3",
-   "file": "Nightdeck 4.3.apk",
-   "sha256": "0dc4816442808de6ca67aa8ee4f11a088be0778746443c56236f9a0c89c7ed27",
+   "code": 169,
+   "name": "4.4",
+   "file": "Nightdeck 4.4.apk",
+   "sha256": "d62a51508d5c9df76465c71bbfe39830865810a86ee94553fa253db74255ca4c",
    "notes": [
-    "Plasma: flows out from the middle of the cover, where it is see-through, over the edge and on behind it; colour gradient; expands more; follows quiet music too",
-    "Mandala: calm now. It always moves slowly, the bass only makes it brighter and lets it sparkle; flowers of two strings in both colours"
+    "Mandala: hits much harder. Every beat throws a wave of light off the cover that travels outwards through the pattern; spin and speed stay as they were",
+    "The cover shakes again with Mandala too"
    ]
   },
   {
